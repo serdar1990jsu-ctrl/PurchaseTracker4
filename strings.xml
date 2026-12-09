@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">Satın Alma Takip</string>
+    <string name="app_name_short">SatınAlma</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_stores">Mağazalar</string>
+    <string name="nav_new_purchase">Yeni Alışveriş</string>
+    <string name="nav_payments">Ödemeler</string>
+    <string name="nav_materials">Malzeme Listesi</string>
+    <string name="nav_reports">Hesap Raporları</string>
+    <string name="nav_excel">Excel İşlemleri</string>
+    <string name="nav_backup">Yedekleme</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Home Screen -->
+    <string name="total_stores">Toplam Mağaza</string>
+    <string name="total_tmt_debt">Toplam TMT Borcu</string>
+    <string name="total_usd_debt">Toplam USD Borcu</string>
+    <string name="recent_purchases">Son Alışverişler</string>
+    <string name="recent_payments">Son Ödemeler</string>
+    <string name="recent_transactions">Son İşlemler</string>
+    <string name="stores_with_debt">Borçlu Mağazalar</string>
+    <string name="quick_add_purchase">Hızlı Alışveriş Ekle</string>
+    <string name="quick_add_payment">Hızlı Ödeme Ekle</string>
+    <string name="no_data_available">Henüz veri yok</string>
+    <string name="empty_state_add_first_store">İlk mağazayı eklemek için başlayın</string>
+
+    <!-- Store Management -->
+    <string name="store_name">Mağaza Adı</string>
+    <string name="store_phone">Telefon</string>
+    <string name="store_address">Adres</string>
+    <string name="store_description">Açıklama</string>
+    <string name="add_store">Mağaza Ekle</string>
+    <string name="edit_store">Mağazayı Düzenle</string>
+    <string name="delete_store">Mağazayı Sil</string>
+    <string name="store_detail">Mağaza Detayı</string>
+    <string name="total_purchases">Toplam Alışveriş</string>
+    <string name="total_payments">Toplam Ödeme</string>
+    <string name="remaining_tmt_debt">Kalan TMT Borcu</string>
+    <string name="remaining_usd_debt">Kalan USD Borcu</string>
+    <string name="overpayment">Fazla Ödemesi / Alacak</string>
+    <string name="purchase_history">Alışveriş Geçmişi</string>
+    <string name="payment_history">Ödeme Geçmişi</string>
+    <string name="receipts">Fiş/Faturalar</string>
+    <string name="no_purchases_yet">Henüz alışveriş yok</string>
+    <string name="no_payments_yet">Henüz ödeme yok</string>
+    <string name="confirm_delete_store">Bu mağazayı silmek istediğinizden emin misiniz? Tüm ilişkili veriler de silinecektir.</string>
+
+    <!-- Purchase/Invoice -->
+    <string name="new_purchase">Yeni Alışveriş / Fiş</string>
+    <string name="edit_purchase">Alışverişi Düzenle</string>
+    <string name="select_store">Mağaza Seçin</string>
+    <string name="receipt_number">Fiş Numarası</string>
+    <string name="transaction_date">İşlem Tarihi</string>
+    <string name="currency">Para Birimi</string>
+    <string name="exchange_rate">İşlem Kuru (1 Birim = ? TMT)</string>
+    <string name="description">Açıklama</string>
+    <string name="add_item">Malzeme Ekle</string>
+    <string name="material_name">Malzeme Adı</string>
+    <string name="quantity">Miktar</string>
+    <string name="unit">Birim</string>
+    <string name="unit_price">Birim Fiyat</string>
+    <string name="total">Toplam</string>
+    <string name="grand_total">Genel Toplam</string>
+    <string name="receipt_photos">Fiş Fotoğrafları</string>
+    <string name="take_photo">Fotoğraf Çek</string>
+    <string name="choose_from_gallery">Galeriden Seç</string>
+    <string name="save_purchase">Alışverişi Kaydet</string>
+    <string name="update_purchase">Alışverişi Güncelle</string>
+    <string name="delete_purchase">Alışverişi Sil</string>
+    <string name="confirm_delete_purchase">Bu alışverişi silmek istediğinizden emin misiniz? Mağaza bakiyesi güncellenecektir.</string>
+    <string name="material_search_hint">Malzeme ara veya yeni ekle...</string>
+    <string name="no_materials_in_receipt">Bu fişte henüz malzeme yok</string>
+
+    <!-- Payments -->
+    <string name="new_payment">Yeni Ödeme</string>
+    <string name="edit_payment">Ödemeyi Düzenle</string>
+    <string name="payment_amount">Ödeme Tutarı</string>
+    <string name="payment_currency">Ödeme Para Birimi</string>
+    <string name="debt_currency">Hangi Borç Kapatılacak?</string>
+    <string name="payment_exchange_rate">Ödeme Kuru</string>
+    <string name="payment_description">Açıklama</string>
+    <string name="save_payment">Ödemeyi Kaydet</string>
+    <string name="update_payment">Ödemeyi Güncelle</string>
+    <string name="delete_payment">Ödemeyi Sil</string>
+    <string name="confirm_delete_payment">Bu ödemeyi silmek istediğinizden emin misiniz? Mağaza bakiyesi güncellenecektir.</string>
+    <string name="payment_history_title">Ödeme Geçmişi</string>
+    <string name="payment_calculated">Hesaplanan Karşılık: %1$s %2$s</string>
+
+    <!-- Materials -->
+    <string name="material_catalog">Malzeme Kataloğu</string>
+    <string name="import_from_excel">Excel\'den İçe Aktar</string>
+    <string name="export_to_excel">Excel\'e Aktar</string>
+    <string name="search_materials">Malzeme ara...</string>
+    <string name="add_material">Yeni Malzeme Ekle</string>
+    <string name="edit_material">Malzemeyi Düzenle</string>
+    <string name="delete_material">Malzemeyi Sil</string>
+    <string name="material_name_hint">Malzeme adı (örn: Çelik Boru 1 inç)</string>
+    <string name="material_unit_hint">Birim (örn: Adet, Metre, Kg, Ton)</string>
+    <string name="import_success">%1$d malzeme başarıyla içe aktarıldı</string>
+    <string name="import_skipped_duplicates">%1$d tekrar eden malzeme atlandı</string>
+    <string name="import_error">İçe aktarma hatası: %1$s</string>
+
+    <!-- Reports -->
+    <string name="store_account_statement">Mağaza Hesap Ekstresi</string>
+    <string name="date">Tarih</string>
+    <string name="transaction_type">İşlem Türü</string>
+    <string name="amount">Tutar</string>
+    <string name="currency_col">Para Birimi</string>
+    <string name="exchange_rate_col">Kur</string>
+    <string name="tmt_equivalent">TMT Karşılığı</string>
+    <string name="purchase_type">Alışveriş</string>
+    <string name="payment_type">Ödeme</string>
+    <string name="tmt_balance">TMT Bakiyesi</string>
+    <string name="usd_balance">USD Bakiyesi</string>
+    <string name="total_purchase_count">Toplam Alışveriş Sayısı</string>
+    <string name="total_payment_count">Toplam Ödeme Sayısı</string>
+    <string name="export_report">Raporu Excel\'e Aktar</string>
+
+    <!-- Excel Operations -->
+    <string name="excel_operations">Excel İşlemleri</string>
+    <string name="export_all_stores">Tüm Mağazaları Dışa Aktar</string>
+    <string name="export_store_detail">Mağaza Detayını Dışa Aktar</string>
+    <string name="export_materials">Malzeme Listesini Dışa Aktar</string>
+    <string name="export_payments">Ödemeleri Dışa Aktar</string>
+    <string name="select_store_for_export">Dışa aktarılacak mağazayı seçin</string>
+    <string name="export_success">Dosya kaydedildi: %1$s</string>
+    <string name="export_error">Dışa aktarma hatası: %1$s</string>
+    <string name="share_file">Dosyayı Paylaş</string>
+
+    <!-- Backup -->
+    <string name="backup_restore">Yedekleme ve Geri Yükleme</string>
+    <string name="create_backup">Yedek Oluştur</string>
+    <string name="restore_backup">Yedekten Geri Yükle</string>
+    <string name="backup_database">Veritabanı Yedekle</string>
+    <string name="backup_photos">Fotoğrafları Yedekle</string>
+    <string name="backup_complete">Yedekleme tamamlandı: %1$s</string>
+    <string name="restore_complete">Geri yükleme tamamlandı. Uygulama yeniden başlatılacak.</string>
+    <string name="backup_error">Yedekleme hatası: %1$s</string>
+    <string name="restore_error">Geri yükleme hatası: %1$s</string>
+    <string name="select_backup_file">Yedek dosyasını seçin</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="currency_settings">Para Birimi Ayarları</string>
+    <string name="default_tmt_rate">Varsayılan TMT Kuru (1 USD = ? TMT)</string>
+    <string name="appearance">Görünüm</string>
+    <string name="theme_light">Açık Tema</string>
+    <string name="theme_dark">Koyu Tema</string>
+    <string name="theme_system">Sistem Ayarı</string>
+    <string name="about">Hakkında</string>
+    <string name="version">Sürüm 1.0.0</string>
+    <string name="developer">İnşaat Satın Alma Departmanı için geliştirilmiştir</string>
+
+    <!-- Common -->
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="edit">Düzenle</string>
+    <string name="add">Ekle</string>
+    <string name="search">Ara</string>
+    <string name="filter">Filtrele</string>
+    <string name="loading">Yükleniyor...</string>
+    <string name="error">Hata</string>
+    <string name="success">Başarılı</string>
+    <string name="warning">Uyarı</string>
+    <string name="confirm">Onayla</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="ok">Tamam</string>
+    <string name="close">Kapat</string>
+    <string name="done">Bitti</string>
+    <string name="next">İleri</string>
+    <string name="previous">Geri</string>
+    <string name="required_field">Bu alan zorunludur</string>
+    <string name="invalid_number">Geçersiz sayı formatı</string>
+    <string name="positive_number_required">Sayı pozitif olmalıdır</string>
+    <string name="tmt">TMT</string>
+    <string name="usd">USD</string>
+    <string name="currency_tmt">Türkmenistan Manatı (TMT)</string>
+    <string name="currency_usd">Amerikan Doları (USD)</string>
+    <string name="unit_piece">Adet</string>
+    <string name="unit_meter">Metre</string>
+    <string name="unit_kg">Kg</string>
+    <string name="unit_ton">Ton</string>
+    <string name="unit_box">Kutu</string>
+    <string name="unit_pack">Paket</string>
+    <string name="unit_roll">Rulo</string>
+</resources>

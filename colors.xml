@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Navy & Turquoise Theme -->
+    <color name="navy_dark">#0D1B2A</color>
+    <color name="navy_medium">#1B2A4A</color>
+    <color name="navy_light">#2C3E6B</color>
+    <color name="turquoise_dark">#007B83</color>
+    <color name="turquoise_medium">#0096A0</color>
+    <color name="turquoise_light">#00B4C8</color>
+    <color name="turquoise_pale">#E0F7FA</color>
+
+    <!-- Surface Colors -->
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_light">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#334155</color>
+    <color name="text_tertiary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_surface">#1E293B</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#059669</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="warning_orange">#D97706</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="error_red">#DC2626</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="info_blue">#2563EB</color>
+    <color name="info_light">#DBEAFE</color>
+
+    <!-- Debt Colors -->
+    <color name="debt_red">#DC2626</color>
+    <color name="debt_light">#FEF2F2</color>
+    <color name="credit_green">#059669</color>
+    <color name="credit_light">#ECFDF5</color>
+
+    <!-- Divider & Border -->
+    <color name="divider_light">#E2E8F0</color>
+    <color name="border_light">#CBD5E1</color>
+
+    <!-- Shadow -->
+    <color name="shadow_color">#000000</color>
+    <color name="scrim">#7F000000</color>
+
+    <!-- Material3 Dynamic Colors mappings -->
+    <color name="md_sys_color_primary">#0D1B2A</color>
+    <color name="md_sys_color_on_primary">#FFFFFF</color>
+    <color name="md_sys_color_primary_container">#00B4C8</color>
+    <color name="md_sys_color_on_primary_container">#0D1B2A</color>
+    <color name="md_sys_color_secondary">#1B2A4A</color>
+    <color name="md_sys_color_on_secondary">#FFFFFF</color>
+    <color name="md_sys_color_secondary_container">#D1E8FF</color>
+    <color name="md_sys_color_on_secondary_container">#0D1B2A</color>
+    <color name="md_sys_color_tertiary">#007B83</color>
+    <color name="md_sys_color_on_tertiary">#FFFFFF</color>
+    <color name="md_sys_color_tertiary_container">#CFEEF0</color>
+    <color name="md_sys_color_on_tertiary_container">#0D1B2A</color>
+    <color name="md_sys_color_error">#DC2626</color>
+    <color name="md_sys_color_on_error">#FFFFFF</color>
+    <color name="md_sys_color_error_container">#FEE2E2</color>
+    <color name="md_sys_color_on_error_container">#DC2626</color>
+    <color name="md_sys_color_background">#F8FAFC</color>
+    <color name="md_sys_color_on_background">#0F172A</color>
+    <color name="md_sys_color_surface">#FFFFFF</color>
+    <color name="md_sys_color_on_surface">#0F172A</color>
+    <color name="md_sys_color_surface_variant">#E2E8F0</color>
+    <color name="md_sys_color_on_surface_variant">#334155</color>
+    <color name="md_sys_color_outline">#64748B</color>
+    <color name="md_sys_color_outline_variant">#94A3B8</color>
+    <color name="md_sys_color_shadow">#000000</color>
+    <color name="md_sys_color_scrim">#000000</color>
+    <color name="md_sys_color_inverse_surface">#334155</color>
+    <color name="md_sys_color_inverse_on_surface">#F8FAFC</color>
+    <color name="md_sys_color_inverse_primary">#00B4C8</color>
+</resources>
